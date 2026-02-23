@@ -1,0 +1,9 @@
+streamlit>=1.36
+pandas>=2.2
+numpy>=1.26
+scipy>=1.11
+scikit-learn>=1.4
+jieba>=0.42
+plotly>=5.22
+xlsxwriter>=3.2
+openpyxl>=3.1
